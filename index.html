@@ -15,7 +15,7 @@
     <header class="fixed inset-x-0 top-0 z-50 hidden w-full lg:block">
       <nav class="relative flex w-full items-center justify-between gap-3 border-b-4 border-yellow-400 bg-white px-4 py-3 text-black shadow-xl shadow-black/10 transition-colors dark:bg-black dark:text-white dark:shadow-black/30 sm:px-6 lg:px-10">
         <a href="#home" id="home-link" class="group flex items-center gap-3">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJVjcHP8py3WiZBY3nZZquuclo0ARXwMpL4_-Z73sNdw&amp;s=10" alt="World Explorer Earth logo" class="h-11 w-11 rounded-full object-cover shadow-lg shadow-yellow-500/30">
+          <img src="/images/planet-earth-from-space-with-visible-continents.jpg" alt="World Explorer Earth logo" class="h-11 w-11 rounded-full object-cover shadow-lg shadow-yellow-500/30">
           <span>
             <span class="block text-lg font-extrabold sm:text-2xl">World<span class="text-yellow-700 dark:text-yellow-300">Explorer.</span></span>
             <span class="block text-[9px] uppercase tracking-[0.2em] text-slate-500 dark:text-white/60">Beyond Boundaries</span>
@@ -52,8 +52,11 @@
     <main id="home">
       <!-- HERO: dark glass design with the discovery message and totals -->
       <section class="relative flex min-h-[92svh] items-center overflow-hidden bg-black pt-16 text-white lg:min-h-screen lg:pt-28">
-        <img src="planet-earth-from-space-with-visible-continents.jpg" alt="Earth seen from space with its continents illuminated" fetchpriority="high" class="absolute inset-0 h-full w-full scale-105 object-cover object-[center_58%] opacity-60 lg:opacity-85">
-        <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/20"></div>
+        <picture class="absolute inset-0 block h-full w-full">
+          <source media="(max-width: 1023px)" srcset="images/planet-earth-mobile.jpg">
+          <img src="images/planet-earth-hero.jpg" alt="Earth seen from space with its continents illuminated" fetchpriority="high" class="h-full w-full scale-105 object-cover object-[center_58%] opacity-75 lg:opacity-85">
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/95 via-black/75 to-black/30 lg:from-black/90 lg:via-black/65 lg:to-black/10"></div>
         <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black to-transparent"></div>
 
         <div class="relative z-10 mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10">
@@ -220,6 +223,6 @@
     <div id="compare-content" class="grid grid-cols-1 gap-4 sm:grid-cols-2"></div>
   </dialog>
 
-  <script src="script.js"></script>
+  <script src="./Script.js?v=1"></script>
 </body>
 </html>
